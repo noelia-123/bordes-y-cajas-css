@@ -1,0 +1,42 @@
+/* 1. Encabezado h1 con borde inferior azul sólido de 2px */
+*{
+    margin: 0;
+    padding: 0;
+}
+.a {
+    padding-left: 10px;
+    padding-right: 10px;
+    background-color: #60caee;
+}
+  
+.b {
+    padding: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    background-color: #60caee;
+}
+  
+.c {
+    margin-top: 30px;
+    margin-bottom: 30px;
+    background-color: #60caee;
+   
+}
+  
+.d {
+    padding: 5px;
+    background-color: #60caee;
+}
+  
+.e {
+    margin-top: 15px;
+    margin-bottom: 15px;
+    background-color: #60caee;
+}
+
+.f li {
+    margin-bottom: 15px;
+    background-color: #FFFF00;
+    padding: 5px;
+}
+  
